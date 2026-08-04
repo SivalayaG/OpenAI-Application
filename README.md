@@ -1,4 +1,4 @@
-# openai-application
+# OpenAI-Application
 
 To install dependencies:
 
